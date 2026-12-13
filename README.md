@@ -1,4 +1,31 @@
-## Hi there 👋
+#№№ luvlately
+⚙️ Backend apps, reverse engineering.
+🧠 ML.
+🔗 Blockchain, automation.
+🔍 Always curious about how things work under the hood.
+🎓 Education: B.S. in Intelligent Data Analysis and Processing.
+✉️ Contact: [Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](@luvlate)
+
+### 💬 Ask me about
+- C++ and low-level optimization
+- Python for ML and automation
+
+### 🚧 Currently working on
+- Opsec tool(Sonata)
+- SC player
+- Learning Rust by making password manager
+- NLP tool for osint
+<!--
+### ⚡ Fun fact
+- Best coding after midnight 🌙
+-->
+
+
+
+
+
+
+
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
